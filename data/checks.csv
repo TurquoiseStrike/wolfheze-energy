@@ -147,3 +147,9 @@ date,supplier,result,notes
 2026-11-26,Vandebron,not_found,official tarievenblad still not linked (curl + search + browser on modelcontract pages)
 2026-11-27,Vandebron,unchanged,official modelcontract page is undated and shows 0.34536 incl tax vs keuze 0.44747; looks stale so not recorded; comparison row kept
 2026-11-29,Vandebron,not_found,official sheet not found again (search, curl, browser: modelcontract and variabel pages show no prices)
+2026-11-30,Vattenfall,unchanged,"keuze.nl energietarieven 30 Nov 2026: variabel 0.3284 matches recorded version; blocked-site document routes retried (404), fixed charge still unknown"
+2026-11-30,Essent,unchanged,"keuze.nl energietarieven 30 Nov 2026: variabel 0.3885 matches recorded version; blocked-site document routes retried (404), fixed charge still unknown"
+2026-11-30,Vandebron,unchanged,"keuze.nl energietarieven 30 Nov 2026: variabel 0.4475 matches recorded version; blocked-site document routes retried (404), fixed charge still unknown"
+2026-11-30,Energiedirect,unchanged,"keuze.nl energietarieven 30 Nov 2026: variabel 0.3819 matches recorded version; blocked-site document routes retried (404), fixed charge still unknown"
+2026-11-30,Eneco,new_version,official page changed (0.40979 single)
+2026-11-30,Oxxio,new_version,official page changed (0.40545 single)
