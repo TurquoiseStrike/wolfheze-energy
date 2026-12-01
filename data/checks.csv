@@ -153,3 +153,13 @@ date,supplier,result,notes
 2026-11-30,Energiedirect,unchanged,"keuze.nl energietarieven 30 Nov 2026: variabel 0.3819 matches recorded version; blocked-site document routes retried (404), fixed charge still unknown"
 2026-11-30,Eneco,new_version,official page changed (0.40979 single)
 2026-11-30,Oxxio,new_version,official page changed (0.40545 single)
+2026-12-01,Pure Energie,new_version,official sheet valid 24-11-2026: 0.39520
+2026-12-01,Eneco,unchanged,official page 0.40979 matches
+2026-12-01,Oxxio,unchanged,official page 0.40545 matches
+2026-12-01,Mega,unchanged,official page 12-2026 0.43024 already recorded
+2026-12-01,Coolblue Energie,unchanged,official page variabel unchanged (0.4221811 single; changes quarterly)
+2026-12-01,Budget Energie,unchanged,official page unchanged 0.35285; terms: quarterly changes only; keuze.nl shows 0.4157 unverified
+2026-12-01,Greenchoice,unchanged,keuze.nl 1 Dec 2026 variabel 0.3735 matches; official page has no prices without postcode
+2026-12-01,Vandebron,unchanged,keuze.nl 1 Dec 2026 variabel 0.4475 matches; no official sheet
+2026-12-01,Delta Energie,unchanged,no new sheet found; recorded 1 Oct sheet
+2026-12-01,Innova Energie,unchanged,recorded 1 Nov sheet; keuze lists no variable
