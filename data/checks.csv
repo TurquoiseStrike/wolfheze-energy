@@ -163,3 +163,13 @@ date,supplier,result,notes
 2026-12-01,Vandebron,unchanged,keuze.nl 1 Dec 2026 variabel 0.4475 matches; no official sheet
 2026-12-01,Delta Energie,unchanged,no new sheet found; recorded 1 Oct sheet
 2026-12-01,Innova Energie,unchanged,recorded 1 Nov sheet; keuze lists no variable
+2026-12-02,Mega,new_version,official page row 01-2027: 0.48438 single from 2027-01-01 (12-2026 0.43024 already recorded)
+2026-12-02,Eneco,unchanged,official page 0.40979 matches
+2026-12-02,Oxxio,unchanged,official page 0.40545 matches
+2026-12-02,Budget Energie,unchanged,official page variabel block 0.32865 matches (quarterly changes only)
+2026-12-02,Coolblue Energie,unchanged,official page variabel 0.4221811 single matches
+2026-12-02,Pure Energie,unchanged,modelcontract page still links the sheet per 24-11-2026
+2026-12-02,Delta Energie,unchanged,no newer sheet found on site; recorded 1 Oct sheet
+2026-12-02,Innova Energie,unchanged,no newer sheet found; recorded 1 Nov sheet
+2026-12-02,Greenchoice,unchanged,"official page no prices without postcode, no newer sheet found by search; keuze.nl 2 Dec shows variabel 0.3866 vs recorded comparison row 0.3735 (terms: quarterly changes, so not treated as new version)"
+2026-12-02,Vandebron,unchanged,"keuze.nl 2 Dec variabel 0.4053 vs recorded 0.4475; comparison sites inconsistent, no official sheet"

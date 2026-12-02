@@ -10,3 +10,4 @@ date,scope,supplier,type,summary,url
 2026-10-22,market,Mega,price_change,Mega variable rises to EUR 0.43024/kWh single per 2026-12-01 (from 0.42215 in Nov),https://www.mega.nl/variabel-contract-ontwikkeling-prijzen/
 2026-01-22,supplier,Budget Energie,price_change,Budget Energie raised variable electricity price for new customers from 0.267 to 0.274 EUR/kWh (single),https://www.energievergelijk.nl/nieuws/budget-energie-verhoogt-variabele-tarieven-voor-stroom-en-gas
 2026-11-12,regulation,,regulation,"Vattenfall news: electricity energy tax 1st bracket falls from 0.1108 to 0.1065 EUR/kWh incl. VAT on 2027-01-01 (not yet on an official Belastingdienst/Rijksoverheid page; config 2027 tax not set)",https://www.vattenfall.nl/nieuws/tarieven-2027-dit-verandert-per-1-januari/
+2026-12-02,market,Mega,price_change,Mega variable published for 2027-01-01: EUR 0.48438/kWh single (from 0.43024 in Dec),https://www.mega.nl/variabel-contract-ontwikkeling-prijzen/
