@@ -10,8 +10,8 @@
   "date": "2027-01-01",
   "scope": "regulation",
   "title": "New energy tax rates (Belastingplan 2027)",
-  "impact": "Changes every supplier's all-in kWh price by the same amount; rate added to config.json once published.",
-  "source": "https://www.belastingdienst.nl"
+  "impact": "Electricity energy tax (1st bracket) falls to 8.80 ct/kWh excl. VAT (from 9.16 ct in 2026), about 10.65 ct incl. VAT; same change for every supplier. Added to config.json.",
+  "source": "https://www.rijksfinancien.nl/sites/default/files/bestanden/belastingplan-2027/pakket-belastingplan-2027/Fiscale-sleuteltabel-2027-incl-correctie-tarieven-energiebelasting-zelfstandigenaftrek.pdf"
  },
  {
   "date": "2027-01-01",

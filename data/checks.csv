@@ -183,3 +183,4 @@ date,supplier,result,notes
 2026-12-03,Delta Energie,unchanged,no newer sheet found; recorded 1 Oct sheet
 2026-12-03,Innova Energie,unchanged,no newer sheet found; recorded 1 Nov sheet
 2026-12-03,Vandebron,unchanged,no official sheet reachable; comparison only
+2026-12-04,Vandebron,not_found,"official tariff sheet still not found (vandebron.nl modelcontract page only links terms PDFs; search + curl); keuze row kept"

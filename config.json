@@ -20,7 +20,7 @@
   "current_contract": {"supplier": null, "since": null, "switch_alert_eur_year": 50},
   "taxes": {
     "vat": 0.21,
-    "energy_tax_eur_kwh_ex_vat": {"2024": 0.1088, "2025": 0.10154, "2026": 0.09161},
+    "energy_tax_eur_kwh_ex_vat": {"2024": 0.1088, "2025": 0.10154, "2026": 0.09161, "2027": 0.0880},
     "note": "Electricity energy tax, 1st bracket, excl. VAT (Belastingdienst). Add next year's rate when published; until then the latest year is assumed."
   },
   "internet": {
