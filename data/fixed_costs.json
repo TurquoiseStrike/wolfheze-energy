@@ -1,7 +1,11 @@
 {
-  "checked_at": "2026-11-05",
-  "grid_costs_eur_year": 478.0420,
-  "energy_tax_refund_eur_year": 629,
-  "energy_tax_eur_kwh_incl_vat": 0.11085,
-  "sources": ["https://www.liander.nl/-/media/files/tarieven/consument/2026/jaarlijkse-netwerkkosten-stroom-2026-v10.pdf", "https://www.rijksoverheid.nl/onderwerpen/energie-thuis/vraag-en-antwoord/opbouw-energierekening"]
+ "checked_at": "2026-12-10",
+ "grid_costs_eur_year": 478.042,
+ "energy_tax_refund_eur_year": 629,
+ "energy_tax_eur_kwh_incl_vat": 0.11085,
+ "sources": [
+  "https://www.liander.nl/-/media/files/tarieven/consument/2026/jaarlijkse-netwerkkosten-stroom-2026-v10.pdf",
+  "https://www.rijksoverheid.nl/onderwerpen/energie-thuis/vraag-en-antwoord/opbouw-energierekening"
+ ],
+ "note_2027": "ACM set 2027 grid tariffs on 27 Nov 2026; Liander 3x25A electricity figure per secondary sources (proposal 582.45 incl VAT vs 478.04 in 2026) not yet read from an official Liander sheet; 2026 figure kept until 2027 sheet is found (searched 2026-12-10)"
 }

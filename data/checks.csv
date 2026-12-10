@@ -184,3 +184,13 @@ date,supplier,result,notes
 2026-12-03,Innova Energie,unchanged,no newer sheet found; recorded 1 Nov sheet
 2026-12-03,Vandebron,unchanged,no official sheet reachable; comparison only
 2026-12-04,Vandebron,not_found,"official tariff sheet still not found (vandebron.nl modelcontract page only links terms PDFs; search + curl); keuze row kept"
+2026-12-10,Mega,unchanged,12-2026 and 01-2027 rows already recorded
+2026-12-10,Coolblue Energie,unchanged,variable block still 0.4221811 / 10.99 month (updated block on page is the 1y fixed)
+2026-12-10,Pure Energie,unchanged,sheet per 3-12-2026 is the 1y fixed; variable sheet still per 24-11-2026
+2026-12-10,Greenchoice,unchanged,official sheet link still tarieven-modelcontract-20260518.pdf
+2026-12-10,Budget Energie,not_found,modelcontract page shows no figures in browser; BE_Modelcontract.pdf 404; latest row kept
+2026-12-10,Vandebron,not_found,official tariff sheet still not found; comparison row kept
+2026-12-10,Eneco,new_version,0.40112 single
+2026-12-10,Oxxio,new_version,0.40020 single
+2026-12-10,Innova Energie,new_version,2027-01-01 sheet
+2026-12-10,Delta Energie,new_version,2027-01-01 sheet
