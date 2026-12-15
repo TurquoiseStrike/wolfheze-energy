@@ -34,6 +34,7 @@
       "https://www.greenchoice.nl/stroom-en-gas/modelcontract/"
     ],
     "Vandebron": [
+      "https://vandebron.nl/klantenservice?subject=&section=Nieuwe_variabele_tarieven",
       "https://www.keuze.nl/energie/energieleveranciers/vandebron",
       "https://vandebron.nl/modelcontract"
     ],
@@ -81,6 +82,7 @@
     "samenom.nl Tarieven-Modelcontract-Vast-en-Variabel-DEF.pdf": "comes up in searches for Vandebron but is SamenOM's own tariff sheet"
   },
   "notes": {
-    "Vandebron": "vandebron.nl/modelcontract embeds a JSON price table (turbo-stream in page HTML, no PDF, undated): variable electricity delivery 0.23451 incl VAT + energy tax 0.11085 = 0.34536/kWh, fixed fee 0.34497/day. Differs strongly from keuze.nl (0.447) and page text looks stale (mentions a lock until 1 July 2026), so NOT used as a tariff row."
+    "Vandebron": "vandebron.nl/modelcontract embeds a JSON price table (turbo-stream in page HTML, no PDF, undated): variable electricity delivery 0.23451 incl VAT + energy tax 0.11085 = 0.34536/kWh, fixed fee 0.34497/day. Differs strongly from keuze.nl (0.447) and page text looks stale (mentions a lock until 1 July 2026), so NOT used as a tariff row.",
+    "Vandebron_official": "Official variable tariffs: browse the klantenservice 'Nieuwe_variabele_tarieven' page, click 'Wat zijn mijn nieuwe variabele tarieven?' (found 2026-12-15; gives total incl. tax and VAT per kWh, no fixed charge)."
   }
 }

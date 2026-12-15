@@ -195,3 +195,4 @@ date,supplier,result,notes
 2026-12-10,Innova Energie,new_version,2027-01-01 sheet
 2026-12-10,Delta Energie,new_version,2027-01-01 sheet
 2026-12-13,Vandebron,not_found,"vandebron.nl/modelcontract embeds an undated sheet (single 0.24646 + tax 0.11085 = 0.35731; 2026 tax; page says fixed until 1 July 2026) that contradicts keuze.nl 0.44747; judged stale and not recorded"
+2026-12-15,Vandebron,new_version,official price found on vandebron.nl klantenservice (valid from 2027-01-01)
