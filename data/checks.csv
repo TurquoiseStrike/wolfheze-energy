@@ -196,3 +196,13 @@ date,supplier,result,notes
 2026-12-10,Delta Energie,new_version,2027-01-01 sheet
 2026-12-13,Vandebron,not_found,"vandebron.nl/modelcontract embeds an undated sheet (single 0.24646 + tax 0.11085 = 0.35731; 2026 tax; page says fixed until 1 July 2026) that contradicts keuze.nl 0.44747; judged stale and not recorded"
 2026-12-15,Vandebron,new_version,official price found on vandebron.nl klantenservice (valid from 2027-01-01)
+2026-12-17,Eneco,new_version,single 0.37222 (was 0.40112)
+2026-12-17,Oxxio,new_version,single 0.37615 (was 0.40020)
+2026-12-17,Mega,unchanged,12-2026 and 01-2027 rows already recorded
+2026-12-17,Coolblue Energie,unchanged,official page still 0.42218 single
+2026-12-17,Budget Energie,unchanged,price changes only Jan/Apr/Jul/Oct; tariff sheet links not readable via browser text
+2026-12-17,Greenchoice,not_found,modelcontract page gives no prices via curl; previous record kept
+2026-12-17,Pure Energie,not_found,no newer sheet than 24-11-2026 found
+2026-12-17,Delta Energie,unchanged,2027-01-01 sheet already recorded
+2026-12-17,Innova Energie,unchanged,2027-01-01 sheet already recorded
+2026-12-17,Vandebron,unchanged,official 2027-01-01 tariff already recorded; fixed charge not on official pages
